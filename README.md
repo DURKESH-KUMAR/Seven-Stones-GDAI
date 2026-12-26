@@ -1,150 +1,42 @@
-# Seven Stones - GDAI
+# Seven Stones
 
-This repository contains the development of **Seven Stones**, a digital adaptation of the traditional Indian game, built as part of the **Game Development and Artificial Intelligence (GDAI)** curriculum. The project focuses on implementing gameplay mechanics, artificial intelligence, multiplayer systems, and interactive game design using Unity.
+> A 3D digital version of the traditional Indian game Seven Stones (Lagori), built in Unity.
 
----
-
-## About
-
-Seven Stones is a modern recreation of the classic outdoor game, combining traditional gameplay with contemporary game development techniques. The project explores core game development principles including gameplay programming, physics, user interface design, artificial intelligence, and multiplayer architecture.
-
-This repository serves as both a learning resource and a portfolio project demonstrating practical game development skills.
-
----
-
-## Technologies
-
-* Unity
-* C#
-* Visual Studio / Visual Studio Code
-* Git
-* GitHub
-
----
-
-## Repository Structure
-
-```text
-Seven-Stones-GDAI/
-│
-├── Assets/
-├── Packages/
-├── ProjectSettings/
-├── Scripts/
-├── Documentation/
-└── README.md
-```
-
-> The project structure may evolve as development progresses.
-
----
+In the traditional game one team knocks down a stack of stones and tries to rebuild it while the other team defends. This version is in development for the Game Development and Artificial Intelligence (GDAI) curriculum. Character movement and object pickup are in place, along with a UI scene and an early networking scene.
 
 ## Features
 
-The project includes or is intended to include:
+- State-based character with idle, walk, sprint and jump
+- Shrink ability
+- Picking up objects
+- Attacker and Builder team roles defined in the player code
+- Cinemachine camera and Input System controls
+- Rain effects and a park environment
 
-* Traditional Seven Stones gameplay
-* Player movement and controls
-* Physics-based interactions
-* Stone stacking and collision mechanics
-* Ball throwing mechanics
-* Artificial Intelligence for opponents
-* Multiplayer gameplay support
-* User Interface implementation
-* Score management
-* Game state management
-* Audio integration
-* Scene management
+## Files
 
----
+- `Assets/Vishal/CharacterController_Vishal.cs` - main character controller
+- `Assets/Vishal/Interact.cs` - object pickup
+- `Assets/Vishal/TestScene.unity` - gameplay test scene
+- `Assets/Scripts/Player/PlayerMovement.cs` - simple movement script
+- `Assets/Scenes/` - UI and Network scenes
+- `Assets/RainMaker/` - rain effect asset
 
-## Getting Started
-
-### Prerequisites
-
-* Unity Hub
-* Recommended Unity Editor version
-* Visual Studio 2022 or Visual Studio Code
-
-### Installation
-
-Clone the repository:
+## Getting started
 
 ```bash
 git clone https://github.com/DURKESH-KUMAR/Seven-Stones-GDAI.git
+cd Seven-Stones-GDAI
 ```
 
-Open the project through Unity Hub using the appropriate Unity Editor version.
-
----
-
-## Learning Objectives
-
-This project aims to demonstrate:
-
-* Unity game development workflows
-* Object-oriented programming using C#
-* Artificial Intelligence for games
-* Gameplay system architecture
-* Physics and collision handling
-* Multiplayer game development concepts
-* UI implementation and user experience
-* Clean and maintainable code organization
-
----
-
-## Future Improvements
-
-Potential enhancements include:
-
-* Advanced AI behaviors
-* Online multiplayer support
-* Matchmaking system
-* Power-ups and special abilities
-* Multiple game modes
-* Leaderboards
-* Character customization
-* Mobile platform support
-* Performance optimization
-
----
-
-## Screenshots
-
-Gameplay screenshots, videos, or GIFs can be added here as development progresses.
-
-Example:
-
-```text
-docs/images/menu.png
-docs/images/gameplay.png
-docs/images/multiplayer.png
-```
-
----
-
-## Contributing
-
-Contributions, suggestions, and improvements are welcome.
-
-1. Fork the repository.
-2. Create a feature branch.
-3. Commit your changes.
-4. Push your branch.
-5. Submit a Pull Request.
-
----
+1. Install Unity **6000.3.21f1** through Unity Hub.
+2. In Unity Hub choose **Add project from disk** and select the project folder.
+3. Open `Assets/Vishal/TestScene.unity` and press **Play**.
 
 ## License
 
-This repository is intended for educational, research, and portfolio purposes. Unless otherwise specified, all content remains the property of the repository owner.
-
----
+Shared for educational, research and portfolio purposes. Unless otherwise specified, all content remains the property of the repository owner.
 
 ## Author
 
-**Durkesh Kumar S**
-
-GitHub: https://github.com/DURKESH-KUMAR
-
-LinkedIn: https://www.linkedin.com/in/durkeshkumar
+**Durkesh Kumar S** - [GitHub](https://github.com/DURKESH-KUMAR) | [LinkedIn](https://www.linkedin.com/in/durkeshkumar)
